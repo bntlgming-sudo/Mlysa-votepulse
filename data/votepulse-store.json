@@ -1,0 +1,60 @@
+{
+  "election": {
+    "name": "PRU MLYSA 2026",
+    "announcement": "Election information will be announced by LPR.",
+    "open": "",
+    "close": "",
+    "status": "Voting Scheduled"
+  },
+  "parties": [
+    {
+      "id": "party-pwn",
+      "name": "Parti Wawasan Negara",
+      "short": "PWN",
+      "president": "President Not Assigned",
+      "manifesto": "Economic development and national progress.",
+      "logo": "PWN",
+      "votes": 0
+    },
+    {
+      "id": "party-prm",
+      "name": "Parti Rakyat Malaysia",
+      "short": "PRM",
+      "president": "President Not Assigned",
+      "manifesto": "Public welfare and infrastructure development.",
+      "logo": "PRM",
+      "votes": 0
+    },
+    {
+      "id": "party-psp",
+      "name": "Parti Sejahtera Perpaduan",
+      "short": "PSP",
+      "president": "President Not Assigned",
+      "manifesto": "Unity, security and good governance.",
+      "logo": "PSP",
+      "votes": 0
+    }
+  ],
+  "voters": [],
+  "advertisement": {
+    "title": "",
+    "imageUrl": "",
+    "linkUrl": "",
+    "enabled": false
+  },
+  "results": {
+    "visibility": "Not Published",
+    "updatedAt": null
+  },
+  "discord": {
+    "serverId": "",
+    "channelId": "",
+    "notifyOnVerification": true,
+    "notifyOnVote": true,
+    "notifyOnResults": true
+  },
+  "adminCredential": {
+    "email": "ADMIN@LPR",
+    "passwordHash": null
+  }
+}

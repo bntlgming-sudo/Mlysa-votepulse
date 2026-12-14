@@ -1,0 +1,8 @@
+{
+  "name": "VotePulse | LPR Malaysia",
+  "description": "Official-style online election portal and administration console for Lembaga Pilihan Raya Malaysia (PRU MLYSA 2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
